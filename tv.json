@@ -9,6 +9,7 @@
 {"key":"最大资源","name":"最大资源","type":1,"api":"https://api.zuidapi.com/api.php/provide/vod/","playUrl":"","searchable":1,"quickSearch":1,"categories":[]},
 {"key":"量子资源","name":"量子资源","type":1,"api":"http://cj.lziapi.com/api.php/provide/vod/","playUrl":"","searchable":1,"quickSearch":1,"categories":[]},
 {"key":"金鹰资源","name":"金鹰资源","type":1,"api":"https://jyzyapi.com/provide/vod/","playUrl":"","searchable":1,"quickSearch":1,"categories":[]},
+{"key":"速播资源","name":"速播资源","type":1,"api":"https://subocj.com/api.php/provide/vod","playUrl":"","searchable":1,"quickSearch":1,"categories":[]},
 {"key":"魔都资源","name":"魔都资源","type":1,"api":"https://www.mdzyapi.com/api.php/provide/vod/","playUrl":"","searchable":1,"quickSearch":1,"categories":[]}
 ],
 "lives": [
